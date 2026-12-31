@@ -2,6 +2,19 @@
 
 AvaShell Lab is Dargianz’s open-source workspace for trying new ideas for [AvaShell](https://github.com/Dargianz/Avalonia-Shell-FE) and [Mjonir](https://github.com/Dargianz/Mjonir).
 
+## Run the app
+
+The solution was created with [Mjonir.Templates](https://www.nuget.org/packages/Mjonir.Templates) and targets .NET 10. The shared UI is in `AvaShellLab/`. Its Desktop, Browser, Android, and iOS projects use the Mjonir version in `Directory.Packages.props`.
+
+From the repository root, run the target you want to work on.
+
+```sh
+dotnet run --project AvaShellLab.Desktop
+dotnet run --project AvaShellLab.Browser
+```
+
+For browser publishing, native mobile workloads, and platform requirements, see the [Mjonir cross-platform guide](https://github.com/Dargianz/Mjonir/blob/stable/docs/getting-started-xplat.md).
+
 ## License
 
 The MIT License (MIT)

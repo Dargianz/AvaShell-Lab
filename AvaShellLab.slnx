@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="AvaShellLab/AvaShellLab.csproj" />
+  <Project Path="AvaShellLab.Desktop/AvaShellLab.Desktop.csproj" />
+  <Project Path="AvaShellLab.Browser/AvaShellLab.Browser.csproj" />
+  <Project Path="AvaShellLab.Android/AvaShellLab.Android.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="AvaShellLab.iOS/AvaShellLab.iOS.csproj">
+    <Deploy />
+  </Project>
+</Solution>
