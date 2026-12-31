@@ -4,7 +4,7 @@ AvaShell Lab is Dargianz’s open-source workspace for trying new ideas for [Ava
 
 ## Run the app
 
-The solution was created with [Mjonir.Templates](https://www.nuget.org/packages/Mjonir.Templates) and targets .NET 10. The shared UI is in `AvaShellLab/`. Its Desktop, Browser, Android, and iOS projects use the Mjonir version in `Directory.Packages.props`.
+The solution targets .NET 10 and uses the `Mjonir.*` C# API and the Mjonir XAML namespace. The shared UI is in `AvaShellLab/`. Its Desktop, Browser, Android, and iOS projects use the exact Mjonir preview version in `Directory.Packages.props`.
 
 From the repository root, run the target you want to work on.
 
